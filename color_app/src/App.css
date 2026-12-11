@@ -1,0 +1,25 @@
+
+.app {
+  min-height: 100vh;
+  text-align: center;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+h2 {
+  color: black;
+  margin-bottom: 25px;
+}
+
+button {
+  padding: 10px 18px;
+  margin: 7px;
+  border: 1px solid black;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  transform: scale(1.08);
+}
